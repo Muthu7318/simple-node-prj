@@ -13,7 +13,7 @@ app.post("/api/data", (req, res) => {
   const { name, age } = req.body;
 
   res.json({
-    message: "Data received successfully",
+    message: "Data received successfully testing",
     data: { name, age },
   });
 });
